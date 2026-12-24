@@ -10,6 +10,8 @@ on:
   schedule:
     # Every day at 0:55 UTC
     - cron: 55 0 * * *
+  # Run by hand after a release, instead of waiting for the daily run.
+  workflow_dispatch:
 
 permissions: {}
 
@@ -19,7 +21,8 @@ defaults:
 
 jobs:
   autobump:
-    runs-on: ubuntu-latest
+    # macOS, because auditing the cask opens its DMG with hdiutil.
+    runs-on: macos-26
     permissions:
       contents: write
       pull-requests: write
