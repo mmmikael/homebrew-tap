@@ -1,9 +1,9 @@
 cask "mdviewer" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.3.2"
-  sha256 arm:   "a790479fa47162a25284f7a32721c5faabcd12bbf43a9c75dbc7c50695d4e874",
-         intel: "572cc68541a3bd1cbdd7de6720020b78c6971340f4193a4e99e512e46bd94fa8"
+  version "0.3.4"
+  sha256 arm:   "75c12c1064d41b055059f23916de9f7f86406876dfd04af28f5305fe15aded52",
+         intel: "7fc3a5cef645404ced20c9c28b8dc4e3030fc2a1b4ad185fa91906c8794ae508"
 
   url "https://github.com/mmmikael/mdviewer/releases/download/v#{version}/MDViewer_#{version}_#{arch}.dmg"
   name "MDViewer"
